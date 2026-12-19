@@ -3,13 +3,18 @@
   "files": [
     {
       "path": "LICENSE.md",
-      "bytes": 2630,
-      "sha256": "65365568f79bd05ca698a2517b3591a1a5742a6f9e6bb662152c67b64cc9a058"
+      "bytes": 2631,
+      "sha256": "4638c2e75da333ad356b6b3fb99bea7efc42e7ba6114811516551bdbaad3716f"
     },
     {
       "path": "README.md",
       "bytes": 2564,
       "sha256": "e6c4484f51d2113d9d0b9300bfde060ee9c829a10ab7b9dbf758baac43d9c55b"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 3860,
+      "sha256": "006f750805c01c0fc6eaf3213b674c704f07b43a50285af591833230e58059b8"
     },
     {
       "path": "REQUIREMENTS.md",
@@ -174,7 +179,7 @@
     {
       "path": "benchmark/MANIFEST.json",
       "bytes": 2235,
-      "sha256": "28d5f7bb504477de803ffd88d5bce11c08dbde769538a42a679b7ce10314f4ac"
+      "sha256": "96bc98d142a784f83dbd668511aca725d7c4116611aa2bf183ebaea95cdd807f"
     },
     {
       "path": "benchmark/POWER-PROTOCOL.md",
@@ -183,8 +188,8 @@
     },
     {
       "path": "benchmark/PROTOCOL.json",
-      "bytes": 1954,
-      "sha256": "c889f1d3ce1863c9c8179f08c909d76890df7a8dfaedcce1bbeb2032feb4940e"
+      "bytes": 1983,
+      "sha256": "43cf69ae6a16744fae47a20aa2966364ef97fb943cc13f53d0dfee074bcc9e33"
     },
     {
       "path": "benchmark/README.md",
@@ -322,14 +327,19 @@
       "sha256": "4a442a5e3d69a46b20d30e2df131985616d2a86cccbe0dc9cfed845dbc98913b"
     },
     {
+      "path": "reproduce.py",
+      "bytes": 15072,
+      "sha256": "1e67e77bc7e543c0329ad15ae84aded7ce586c005aa5bc9998ba104212917a44"
+    },
+    {
       "path": "samples/README.md",
-      "bytes": 1532,
-      "sha256": "e64830ac0d8211516a6ab9f7d5fb08c645a67c697670d06636996f3f18ce8b19"
+      "bytes": 1520,
+      "sha256": "f54e1d07adaa29bd9ac563bd94659f41a55d44c0fc9d805bbfde6865ce29ef87"
     },
     {
       "path": "samples/SAMPLES.json",
-      "bytes": 1483,
-      "sha256": "54974a969bf60ecd35da6b43e04c66c71a2714dcf3fa88582a7688783461471c"
+      "bytes": 1508,
+      "sha256": "a3b51df029aa6bf95c9111a3d40d8dd2e65234932f0dc27234957bae4894aba5"
     },
     {
       "path": "samples/check_samples.py",
