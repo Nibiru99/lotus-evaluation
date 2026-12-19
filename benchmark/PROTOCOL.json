@@ -42,7 +42,7 @@
   "private_checkpoint_included": false,
   "private_research_operator_included": false,
   "boundary": "Independent repeated512-coordinate blocks; no cross-block mixing",
-  "status": "Local review candidate; no distribution or licence approval",
+  "status": "Published with Lotus evaluation v0.5.0; 30-day internal evaluation licence in LICENSE.md",
   "residual_disclosure": "Compiled optimization code is supplied for review; binary delivery cannot guarantee protection from reverse engineering",
   "energy": "No power stream is captured by this runner; do not infer joules from timings"
 }

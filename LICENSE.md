@@ -4,7 +4,7 @@ Copyright (c) 2026 David Glowalla / UTOPIA. All rights reserved except as grante
 
 This permission applies only to an owner-authorized distribution of this evaluation release. It does not authorize distribution of private development copies, unapproved material or other research systems.
 
-You may use the supplied evaluation software and three designated specimens, without an evaluation fee, for30 days from your first use. This permits internal installation, benchmark/correctness testing on your own or authorized hardware, and reasonable backup copies. Record your first-use date. The period is contractual; the software does not promise a copy-proof expiry mechanism.
+You may use the supplied evaluation software and three designated specimens, without an evaluation fee, for 30 days from your first use. This permits internal installation, benchmark/correctness testing on your own or authorized hardware, and reasonable backup copies. Record your first-use date. The period is contractual; the software does not promise a copy-proof expiry mechanism.
 
 You may share your measured results and reasonable screenshots, identifying the version, hardware, workload, baseline, relevant limits and changes made. Report results accurately; do not imply endorsement or broader performance than was tested. This permission does not authorize redistributing the executable, specimen data or substantial code outside rights otherwise supplied by the owner, applicable law or the hosting platform's terms.
 
