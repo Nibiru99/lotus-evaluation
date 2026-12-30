@@ -43,4 +43,4 @@ Each run writes `<out>/reproduction-receipt.json` and `<out>/reproduction-receip
 
 `app/bin/lotus-center.exe` is a native Windows x64 worker and the desktop app (`Start Lotus.cmd`, Electron) is a Windows workflow. Neither is ported to Linux or macOS. On other systems the integrity, sample, socket, preflight and benchmark checks still run; the centre tests are reported as `SKIPPED`. The runner does not launch the Electron desktop app.
 
-Smoke and preflight runs are functional checks. Their timings are not sustained-performance or energy results. Use is governed by the 30-day internal evaluation licence in `LICENSE.md`.
+Smoke and preflight runs are functional checks. Their timings are not sustained-performance or energy results. Use is governed by the All Rights Reserved notice in `LICENSE.md`.

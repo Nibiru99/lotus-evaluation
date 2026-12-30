@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "LICENSE.md",
-      "bytes": 2631,
-      "sha256": "4638c2e75da333ad356b6b3fb99bea7efc42e7ba6114811516551bdbaad3716f"
+      "bytes": 1233,
+      "sha256": "b34e21dedbe2f622709997014da15d67819bb27333ebd1f9fa7391e21080064e"
     },
     {
       "path": "README.md",
@@ -13,8 +13,8 @@
     },
     {
       "path": "REPRODUCE.md",
-      "bytes": 3860,
-      "sha256": "006f750805c01c0fc6eaf3213b674c704f07b43a50285af591833230e58059b8"
+      "bytes": 3852,
+      "sha256": "2549030954f0c592e751b8f76c46254cfda0a3084cca81bbf611ec7e2d084467"
     },
     {
       "path": "REQUIREMENTS.md",
@@ -179,7 +179,7 @@
     {
       "path": "benchmark/MANIFEST.json",
       "bytes": 2235,
-      "sha256": "96bc98d142a784f83dbd668511aca725d7c4116611aa2bf183ebaea95cdd807f"
+      "sha256": "c40d298a53781763474acca546fd697352e002f94ac76efa6d2a413e84e61932"
     },
     {
       "path": "benchmark/POWER-PROTOCOL.md",
@@ -188,8 +188,8 @@
     },
     {
       "path": "benchmark/PROTOCOL.json",
-      "bytes": 1983,
-      "sha256": "43cf69ae6a16744fae47a20aa2966364ef97fb943cc13f53d0dfee074bcc9e33"
+      "bytes": 1975,
+      "sha256": "ca22e0a4151b5c7b16091a1b9e75c00ccfa84845ef4619dc646dccef8c5ee216"
     },
     {
       "path": "benchmark/README.md",
@@ -333,13 +333,13 @@
     },
     {
       "path": "samples/README.md",
-      "bytes": 1520,
-      "sha256": "f54e1d07adaa29bd9ac563bd94659f41a55d44c0fc9d805bbfde6865ce29ef87"
+      "bytes": 1512,
+      "sha256": "9ed93dfecd8e3a7ab9169f5cbeb943fcf5e0631e881f4181e759a20a40f3a13f"
     },
     {
       "path": "samples/SAMPLES.json",
-      "bytes": 1508,
-      "sha256": "a3b51df029aa6bf95c9111a3d40d8dd2e65234932f0dc27234957bae4894aba5"
+      "bytes": 1500,
+      "sha256": "18eab133b2554094f49920ade3560ed8636609f1fc764618431a24cbf4c9b0d1"
     },
     {
       "path": "samples/check_samples.py",
